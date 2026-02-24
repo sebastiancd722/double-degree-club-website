@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" style="scroll-behavior: smooth; scroll-padding-top: 100px;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Double Degree Club</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              // Overriding slate with a premium neutral/zinc palette
+              slate: {
+                50: '#fafafa',
+                100: '#f5f5f5',
+                200: '#e5e5e5',
+                300: '#d4d4d4',
+                400: '#a3a3a3',
+                500: '#737373',
+                600: '#525252',
+                700: '#404040',
+                800: '#262626',
+                900: '#171717',
+                950: '#0a0a0a', 
+              },
+              brand: {
+                50: '#faf5ff',
+                100: '#f3e8ff',
+                200: '#e9d5ff',
+                300: '#d8b4fe',
+                400: '#c084fc',
+                500: '#a855f7',
+                600: '#9333ea', // Purple accent
+                700: '#7e22ce',
+                800: '#6b21a8',
+                900: '#581c87',
+                950: '#3b0764',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            borderRadius: {
+              DEFAULT: '0px', // Sharper corners for tech/premium feel
+              sm: '2px',
+              md: '4px',
+              lg: '6px',
+              xl: '8px',
+              '2xl': '12px',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Ensure global smooth scroll and offset for fixed headers */
+      html { 
+        scroll-behavior: smooth; 
+        scroll-padding-top: 100px;
+      }
+      body { font-family: 'Inter', system-ui, sans-serif; }
+      
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      
+      /* Subtle mesh gradient for background */
+      .bg-mesh {
+        background-color: #0a0a0a;
+        background-image: radial-gradient(at 40% 20%, rgba(20, 20, 20, 1) 0px, transparent 50%),
+                          radial-gradient(at 80% 0%, rgba(20, 20, 20, 1) 0px, transparent 50%),
+                          radial-gradient(at 0% 50%, rgba(20, 20, 20, 1) 0px, transparent 50%);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-neutral-950 text-white antialiased selection:bg-white selection:text-black">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
